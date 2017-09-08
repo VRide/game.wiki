@@ -2,7 +2,7 @@ The environment to develop the game for **VRide** is based on Unity and the Ocul
 
 - Unity3D 4.5.4f1
 - OVR Unity Integration 0.4.2lib
-- Oculus Runtime SDK 0.4.4
+- Oculus Runtime SDK 0.4.2
 
 With each of these downloaded, follows the installation step-by-step.
 
@@ -20,7 +20,7 @@ Before proceeding verify that you do not have any Unity version of the installed
         
    NOTE: If this folder doesn't appear, you need to configure to display the hidden folders.
 
-3. Install the Oculus Runtime, _oculus_runtime_rev_1_sdk_0.4.4_win.exe_, just pressing next.
+3. Install the Oculus Runtime, _oculus_runtime_rev_1_sdk_0.4.2_win.exe_, just pressing next.
 
 4. Unpack the _ovr_unity_0.4.2_lib.zip_. Open Unity, then do a double click on _OculusUnityIntegration.unitypackage_. This will import things needed to run Oculus on Unity.
 
